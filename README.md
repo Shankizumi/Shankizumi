@@ -75,13 +75,8 @@ const shanks = {
 
 **A technical, brainy, chess-like game that makes you use your brain against your opponents.**
 
-<a href="https://github.com/Shankizumi/CrysChess">
-  <img src="https://github-stats-extended.vercel.app/api/pin/?username=Shankizumi&repo=CrysChess&theme=dark&hide_border=true&title_color=ef4444&icon_color=ef4444" alt="CrysChess repository" />
-</a>
-
-<br/>
-
-[![Explore CrysChess](https://img.shields.io/badge/Explore_the_code-EF4444?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Shankizumi/CrysChess)
+![Status](https://img.shields.io/badge/source-private-1f2937?style=for-the-badge&logo=github&logoColor=white)
+![Type](https://img.shields.io/badge/type-strategy_game-EF4444?style=for-the-badge)
 
 </div>
 

@@ -69,22 +69,31 @@ const shanks = {
 
 ## 🚀 Featured Projects
 
-<!--
-  TO SHOW YOUR PROJECTS:
-  1. Replace REPO_NAME_1 and REPO_NAME_2 with real repository names.
-  2. Move the closing comment arrow so it sits ABOVE the <div>.
-
 <div align="center">
-  <a href="https://github.com/Shankizumi/REPO_NAME_1">
-    <img src="https://github-stats-extended.vercel.app/api/pin/?username=Shankizumi&repo=REPO_NAME_1&theme=dark&hide_border=true&title_color=ef4444" alt="Project 1" />
-  </a>
-  <a href="https://github.com/Shankizumi/REPO_NAME_2">
-    <img src="https://github-stats-extended.vercel.app/api/pin/?username=Shankizumi&repo=REPO_NAME_2&theme=dark&hide_border=true&title_color=ef4444" alt="Project 2" />
-  </a>
-</div>
--->
 
-*Fresh builds landing here soon. Meanwhile, dig through my [repositories](https://github.com/Shankizumi?tab=repositories).*
+### ♟️ CrysChess
+
+**A technical, brainy, chess-like game that makes you use your brain against your opponents.**
+
+<a href="https://github.com/Shankizumi/CrysChess">
+  <img src="https://github-stats-extended.vercel.app/api/pin/?username=Shankizumi&repo=CrysChess&theme=dark&hide_border=true&title_color=ef4444&icon_color=ef4444" alt="CrysChess repository" />
+</a>
+
+<br/>
+
+[![Explore CrysChess](https://img.shields.io/badge/Explore_the_code-EF4444?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Shankizumi/CrysChess)
+
+</div>
+
+*More experiments live in my [repositories](https://github.com/Shankizumi?tab=repositories).*
+
+---
+
+## 🎬 Beyond the Code
+
+| ✍️ Stories | 🎥 Videos | 🌙 Side quests |
+|:---:|:---:|:---:|
+| I write novels | [I make YouTube videos](https://youtube.com/@shankizumi) | Tiny 2 AM ideas that turn into real things |
 
 ---
 

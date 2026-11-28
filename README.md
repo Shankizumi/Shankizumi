@@ -97,9 +97,7 @@ const shanks = {
 
 </div>
 
-<!-- SNAKE: after running snake.yml once, delete the line "START SNAKE" and the line "END SNAKE", plus this note. -->
 
-<!-- START SNAKE
 
 ## 🐍 Watch my contributions get eaten
 
@@ -107,6 +105,5 @@ const shanks = {
   <img src="https://raw.githubusercontent.com/Shankizumi/Shankizumi/output/snake.svg" alt="Contribution snake" />
 </div>
 
-END SNAKE -->
 
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:ef4444,50:7f1d1d,100:0d1117&height=120&section=footer" alt="" />
